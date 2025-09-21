@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b34274de667bd243ac008b1e51fef1a, type: 3}
+  m_Name: Illia
+  m_EditorClassIdentifier: 
+  tribeName: 2
+  usingDeck:
+  - cardSprite: {fileID: 0}
+    power: 0
+    count: 6
+  - cardSprite: {fileID: 0}
+    power: 3
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 5
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 7
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 9
+    count: 3
+  story: "Illia\uB294 \uC544\uC2A4\uD2B8\uB77C\uB97C \uC218\uD638\uD558\uB294 \uAC83\uC744
+    \uBAA9\uD45C\uB85C \uD0DC\uC5B4\uB09C, \uC2E0\uC758 \uC2E0\uAD00 \uB85C\uB098\uC2A4\uC758
+    \uACE0\uB300 \uC885\uC871\uC785\uB2C8\uB2E4.\n\uC544\uC2A4\uD2B8\uB77C\uC758
+    \uD0C4\uC0DD\uACFC \uD568\uAED8 \uC218\uB9CE\uC740 \uC885\uC871\uB4E4\uC758 \uACF5\uACA9\uC744
+    \uBC84\uD168 \uB0B8 Illia\uB294 \uC544\uC2A4\uD2B8\uB77C\uC758 \uAC15\uB825\uD55C
+    \uD798\uC5D0 \uB9E4\uD639\uB418\uC5B4\uBC84\uB9B0 \uC77C\uBD80 \uC885\uC871\uB4E4\uB85C\uBD80\uD130
+    \uC544\uC2A4\uD2B8\uB77C\uB97C \uBCF4\uD638\uD558\uAE30 \uC704\uD574 \uC544\uC2A4\uD2B8\uB974\uB77C\uB97C
+    \uC9C0\uAD6C\uB85C \uD53C\uC2E0\uC2DC\uD0B5\uB2C8\uB2E4.\nIllia\uB294 \uC9C0\uAD6C\uB85C
+    \uD53C\uC2E0\uC2DC\uD0A8 \uC544\uC2A4\uD2B8\uB77C\uC758 \uBCF4\uD638\uB97C \uC704\uD574
+    \uC5EC\uB7EC\uBD84\uACFC \uD568\uAED8 \uC804\uB825\uC73C\uB85C \uC2F8\uC6B8 \uAC83\uC785\uB2C8\uB2E4.\n"
+  description: "Illia\uB294 \uCE74\uB4DC\uC758 \uCD1D \uC218\uAC00 18\uC7A5\uC73C\uB85C
+    \uC0C1\uB300\uBC29\uC758 \uB192\uC740 \uC22B\uC790 \uCE74\uB4DC\uAC00 \uCE74\uB4DC
+    \uB354\uBBF8\uC5D0 \uC7A0\uB4E4\uC5B4\uC788\uB294 \uD2C8\uC744 \uD0C0 \uBE60\uB974\uAC8C
+    2\uB77C\uC6B4\uB4DC\uB97C \uC2B9\uB9AC\uD558\uB294 \uAC83\uC744 \uBAA9\uD45C\uB85C
+    \uD558\uB294  \uC544\uC8FC \uC2A4\uD53C\uB514\uD55C \uC138\uB825\uC785\uB2C8\uB2E4."

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b34274de667bd243ac008b1e51fef1a, type: 3}
+  m_Name: Frioz
+  m_EditorClassIdentifier: 
+  tribeName: 0
+  usingDeck:
+  - cardSprite: {fileID: 0}
+    power: 1
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 2
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 3
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 4
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 5
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 6
+    count: 3
+  - cardSprite: {fileID: 0}
+    power: 7
+    count: 3
+  story: "\uD504\uB77C\uC774\uC624\uC988\uB294 \uACE0\uB3C4\uB85C \uBC1C\uB2EC\uB41C
+    \uD1B5\uD569 \uC9C0\uAD6C \uC815\uBD80\uAD70\uC785\uB2C8\uB2E4.\n\uC9C0\uAD6C\uB85C
+    \uBD88\uC2DC\uCC29\uD55C \uBBF8\uD655\uC778 \uC5D0\uB108\uC9C0.\n\uC544\uC2A4\uD2B8\uB77C\uB97C
+    \uC628\uC804\uD788 \uC778\uB958\uC758 \uAC83\uC73C\uB85C \uB9CC\uB4E4\uAE30 \uC704\uD574.
+    \n\uC9C0\uAD6C\uB85C \uCE68\uB7B5\uD574\uC624\uB294 \uC774\uC0DD\uBA85\uCCB4\uB4E4\uC744
+    \uB9C9\uAE30 \uC704\uD574.\n\uD1B5\uD569 \uC9C0\uAD6C\uAD70\uC758 \uBAA8\uB4E0
+    \uAE30\uC220\uB825\uC744 \uB3D9\uC6D0\uD574 \uC5EC\uB7EC\uBD84\uB4E4\uACFC \uD568\uAED8
+    \uC2F8\uC6B8 \uAC83\uC785\uB2C8\uB2E4."
+  description: "Frioz\uB294 \uCE74\uB4DC\uB97C \uB530\uB85C \uBF51\uC9C0 \uC54A\uC544\uB3C4
+    \uBAA8\uB4E0 \uCE74\uB4DC\uB97C \uC804\uBD80 \uC0AC\uC6A9\uD560 \uC218 \uC788\uC73C\uBA70,
+    1\uBD80\uD130 7\uAE4C\uC9C0 \uACE0\uB8E8 \uC22B\uC790\uAC00 \uBD84\uD3EC \uB418\uC5B4\uC788\uC5B4
+    \uCD08\uBCF4\uC790\uB4E4\uC5D0\uAC8C \uB9E4\uC6B0 \uC801\uD569\uD55C \uC138\uB825\uC785\uB2C8\uB2E4."

@@ -1,0 +1,4 @@
+repository "Cosmic Clash/Cosmic Clash@14569585163435@cloud"
+  path "/"
+    br "/main"
+    co "/main"
