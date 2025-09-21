@@ -89,7 +89,7 @@ GameObject:
   - component: {fileID: 8781869558284240854}
   m_Layer: 0
   m_Name: Card
-  m_TagString: Untagged
+  m_TagString: Card
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -148,7 +148,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.1625, y: 0.0025, z: 0.225}
+  m_Size: {x: 0.325, y: 0.0025, z: 0.45}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &8781869558284240854
 MonoBehaviour:
@@ -192,7 +192,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.1625, y: 0.0025, z: 0.225}
+  m_LocalScale: {x: 0.325, y: 0.0025, z: 0.45}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4627302919221425252}
@@ -414,7 +414,7 @@ RectTransform:
   m_GameObject: {fileID: 7307362760291524203}
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.16, y: 0.221, z: 1}
+  m_LocalScale: {x: 0.32, y: 0.442, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2346253100791518895}
