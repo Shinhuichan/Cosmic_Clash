@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 4627302919221425252}
   - component: {fileID: 1092275819583081351}
   - component: {fileID: 3459642005358303931}
-  - component: {fileID: 2831667028327805343}
+  - component: {fileID: 8781869558284240854}
   m_Layer: 0
   m_Name: Card
   m_TagString: Untagged
@@ -150,7 +150,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.1625, y: 0.0025, z: 0.225}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &2831667028327805343
+--- !u!114 &8781869558284240854
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -159,27 +159,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4333720839233957671}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ecab9a3a7a59f6947a8a9dd5fc61ce16, type: 3}
+  m_Script: {fileID: 11500000, guid: 6f8a362c56407234f8ca35e28f7605c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  planeMode: 0
-  planeHeight: 0
-  customPlaneNormal: {x: 0, y: 1, z: 0}
-  cameraPlaneDepth: 3
-  ignoreWhenOverUI: 1
-  lockX: 0
-  lockY: 0
-  lockZ: 0
-  useGridSnap: 0
-  gridSize: 0.5
-  useBoundsLimit: 0
-  localLimitBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 5, y: 5, z: 5}
+  clickedReactY: 0.05
   cam: {fileID: 0}
-  raycastMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
 --- !u!1 &4667260274094421317
 GameObject:
   m_ObjectHideFlags: 0
